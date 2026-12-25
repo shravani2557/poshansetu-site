@@ -1,0 +1,388 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Progress — PoshanSetu</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97707',
+        'accent-soft': '#FFEDE3',
+        'on-accent-soft': '#4D2600',
+        'success': '#1C6C41',
+        'success-container': '#E7F4EB',
+        'on-success-container': '#00391D',
+        'warning': '#B56100',
+        'warning-container': '#FFDCC3',
+        'on-warning-container': '#4D2600',
+        'light-primary': '#00552E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1F6E43',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#3E4943',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E7F4EB',
+        'light-on-secondary-container': '#131E19',
+        'light-tertiary': '#904D00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDCC3',
+        'light-on-tertiary-container': '#2F1500',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#FBF9F3',
+        'light-on-background': '#1B1C19',
+        'light-surface': '#FBF9F3',
+        'light-surface-dim': '#DCDAD4',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3EE',
+        'light-surface-container': '#F0EEE8',
+        'light-surface-container-high': '#EAE8E2',
+        'light-surface-container-highest': '#E4E2DD',
+        'light-on-surface': '#1B1C19',
+        'light-surface-variant': '#DBE5DA',
+        'light-on-surface-variant': '#404941',
+        'light-outline': '#707A70',
+        'light-outline-variant': '#BFC9BF',
+        'light-inverse-surface': '#30312D',
+        'light-inverse-on-surface': '#F2F1EB',
+        'light-inverse-primary': '#8AD7A3',
+        'dark-primary': '#8AD7A3',
+        'dark-on-primary': '#00391D',
+        'dark-primary-container': '#1F6E43',
+        'dark-on-primary-container': '#C2FFD2',
+        'dark-secondary': '#BDCAC1',
+        'dark-on-secondary': '#27332D',
+        'dark-secondary-container': '#404C45',
+        'dark-on-secondary-container': '#E7F4EB',
+        'dark-tertiary': '#FFB77D',
+        'dark-on-tertiary': '#4D2600',
+        'dark-tertiary-container': '#6E3900',
+        'dark-on-tertiary-container': '#FFDCC3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131410',
+        'dark-on-background': '#E4E2DD',
+        'dark-surface': '#131410',
+        'dark-surface-dim': '#131410',
+        'dark-surface-bright': '#393936',
+        'dark-surface-container-lowest': '#0E0F0B',
+        'dark-surface-container-low': '#1B1C19',
+        'dark-surface-container': '#1F201C',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#353531',
+        'dark-on-surface': '#E4E2DD',
+        'dark-surface-variant': '#404941',
+        'dark-on-surface-variant': '#BFC9BF',
+        'dark-outline': '#89938A',
+        'dark-outline-variant': '#404941',
+        'dark-inverse-surface': '#E4E2DD',
+        'dark-inverse-on-surface': '#30312D',
+        'dark-inverse-primary': '#1C6C41',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    body.lang-kn { font-family: 'Noto Sans Kannada', 'Instrument Sans', sans-serif; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Shared Navigation Header -->
+  <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-4 md:px-6 h-18 py-3 flex items-center justify-between gap-4">
+      <a href="../home/Home.html" class="flex items-center gap-3 shrink-0">
+        <span class="w-10 h-10 rounded-xl bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">eco</span>
+        </span>
+        <div class="flex flex-col">
+          <span class="font-headline text-headline-sm text-light-primary leading-none" data-i18n="brandName">PoshanSetu</span>
+          <span class="text-label-sm text-light-on-surface-variant" data-i18n="brandSub">Community Nutrition</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-1" aria-label="Main Navigation">
+        <a href="../home/Home.html" class="px-3 py-2 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg" data-i18n="navHome">Home</a>
+        <a href="../home/Home.html#about" class="px-3 py-2 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg" data-i18n="navAbout">About Us</a>
+        <a href="../nutrition-learning/NutritionLearning.html" class="px-3 py-2 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg" data-i18n="navLearning">Nutrition Learning</a>
+        <a href="../baseline-survey/BaselineSurvey.html" class="px-3 py-2 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg" data-i18n="navBaseline">Baseline Survey</a>
+        <a href="../nutrition-learning/NutritionLearning.html#quiz" class="px-3 py-2 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg" data-i18n="navQuiz">Nutrition Quiz</a>
+        <a href="../baseline-survey/BaselineSurvey.html#post-survey" class="px-3 py-2 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg" data-i18n="navPost">Post Survey</a>
+        <a href="../my-progress/MyProgress.html" class="px-3 py-2 rounded-full bg-light-secondary-container text-light-primary font-label text-label-lg" data-i18n="navProgress">My Progress</a>
+        <a href="../admin-dashboard/AdminDashboard.html" class="px-3 py-2 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg" data-i18n="navAdmin">Admin Login</a>
+      </nav>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <div class="inline-flex items-center rounded-full bg-light-surface-container p-1 border border-light-outline-variant" role="group" aria-label="Language Selector">
+          <button type="button" id="btn-lang-en" onclick="setLang(&#39;en&#39;)" class="px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">EN</button>
+          <button type="button" id="btn-lang-kn" onclick="setLang(&#39;kn&#39;)" class="px-3 py-1 rounded-full text-light-on-surface-variant font-label text-label-sm">ಕನ್ನಡ</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 md:px-6 py-8 md:py-12 flex flex-col gap-6">
+
+    <!-- Demo Mode Banner -->
+    <div class="p-4 rounded-lg bg-accent-soft text-on-accent-soft border border-light-tertiary-container flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5">
+        <span class="material-symbols-outlined" aria-hidden="true">science</span>
+        <span class="text-body-md font-title" data-i18n="demoBanner">Demo Data Mode — Google Apps Script backend is not connected yet. Sample IDs: PS-2026-0104 (Completed) or PS-2026-0218 (Baseline Only).</span>
+      </div>
+    </div>
+
+    <!-- Participant ID Lookup Card -->
+    <section class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant p-6 md:p-8 shadow-sm flex flex-col gap-4">
+      <div>
+        <h1 class="font-headline text-headline-lg text-light-on-surface" data-i18n="progTitle">My Nutrition Progress</h1>
+        <p class="text-body-md text-light-on-surface-variant" data-i18n="progSub">Enter your Participant ID to view only your own baseline and post-programme survey results.</p>
+      </div>
+      <form onsubmit="lookupProgress(event)" class="flex flex-col sm:flex-row gap-3 items-end">
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex-1 w-full flex flex-col gap-1.5">
+          <span class="font-label text-label-lg text-light-on-surface" data-i18n="pidLabel" data-design-text-token="label-lg">Participant ID</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined absolute left-3.5 text-light-on-surface-variant pointer-events-none" aria-hidden="true">badge</span>
+            <input type="text" id="pid-search" value="PS-2026-0104" placeholder="PS-2026-0104" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest pl-11 pr-4 py-3 font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          </div>
+        </label>
+        <button type="submit" class="px-6 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change shrink-0" data-i18n="btnCheckProgress">View My Progress</button>
+      </form>
+      <div class="flex flex-wrap gap-2">
+        <button type="button" onclick="quickFill(&#39;PS-2026-0104&#39;)" class="px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-label-sm">Demo: PS-2026-0104 (Completed)</button>
+        <button type="button" onclick="quickFill(&#39;PS-2026-0218&#39;)" class="px-3 py-1 rounded-full bg-light-surface-container text-light-on-surface-variant font-mono text-label-sm">Demo: PS-2026-0218 (Pending Post)</button>
+      </div>
+    </section>
+
+    <!-- Progress Details Panel -->
+    <section id="progress-result" class="flex flex-col gap-6">
+      <!-- Identity & Status Strip -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-5 flex flex-col gap-1">
+          <span class="text-label-sm text-light-on-surface-variant" data-i18n="lblPid">Participant ID</span>
+          <span class="font-mono text-headline-sm text-light-primary" id="res-pid">PS-2026-0104</span>
+        </div>
+        <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-5 flex flex-col gap-1">
+          <span class="text-label-sm text-light-on-surface-variant" data-i18n="lblCat">Category</span>
+          <span class="font-title text-title-lg text-light-on-surface" id="res-cat">Student</span>
+        </div>
+        <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-5 flex flex-col gap-1">
+          <span class="text-label-sm text-light-on-surface-variant" data-i18n="lblAge">Age Group</span>
+          <span class="font-title text-title-lg text-light-on-surface" id="res-age">Youth</span>
+        </div>
+      </div>
+
+      <!-- Pending Post Survey Alert -->
+      <div id="pending-post-alert" hidden class="bg-warning-container text-on-warning-container rounded-xl border border-light-tertiary p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div class="flex items-start gap-3">
+          <span class="material-symbols-outlined text-headline-md shrink-0" aria-hidden="true">pending_actions</span>
+          <p class="text-body-lg font-title" data-i18n="pendingMsg">Your baseline survey is completed. Please complete the post-programme survey to view your improvement.</p>
+        </div>
+        <a href="../baseline-survey/BaselineSurvey.html#post-survey" class="px-5 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg shrink-0" data-i18n="btnTakePost">Complete Post Survey</a>
+      </div>
+
+      <!-- Scores + Chart -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+        <div class="lg:col-span-5 flex flex-col gap-4">
+          <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-5 flex items-center justify-between">
+            <div>
+              <span class="text-label-sm text-light-on-surface-variant" data-i18n="lblBaseScore">Baseline Knowledge Score</span>
+              <p class="font-mono text-headline-lg text-light-on-surface tabular-nums" id="res-base-score">2 / 5 (40%)</p>
+              <span class="text-body-md text-light-on-surface-variant" id="res-base-date">Completed: 12 Dec 2026</span>
+            </div>
+            <span class="w-11 h-11 rounded-full bg-light-surface-container text-light-on-surface-variant inline-flex items-center justify-center"><span class="material-symbols-outlined" aria-hidden="true">flag</span></span>
+          </div>
+
+          <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-5 flex items-center justify-between">
+            <div>
+              <span class="text-label-sm text-light-on-surface-variant" data-i18n="lblPostScore">Post-Survey Knowledge Score</span>
+              <p class="font-mono text-headline-lg text-light-primary tabular-nums" id="res-post-score">5 / 5 (100%)</p>
+              <span class="text-body-md text-light-on-surface-variant" id="res-post-date">Completed: 22 Dec 2026</span>
+            </div>
+            <span class="w-11 h-11 rounded-full bg-light-secondary-container text-light-primary inline-flex items-center justify-center"><span class="material-symbols-outlined" aria-hidden="true">task_alt</span></span>
+          </div>
+
+          <div class="bg-success-container text-on-success-container rounded-lg border border-light-primary p-5 flex items-center justify-between">
+            <div>
+              <span class="text-label-sm" data-i18n="lblImp">Awareness Improvement</span>
+              <p class="font-mono text-headline-lg tabular-nums" id="res-imp">+60% (+3 pts)</p>
+            </div>
+            <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">trending_up</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-6 flex flex-col gap-3">
+          <h2 class="font-headline text-headline-sm text-light-on-surface" data-i18n="chartTitle">Before &amp; After Score Comparison</h2>
+          <div class="relative flex-1 min-h-64">
+            <canvas id="progressChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-light-surface-container-low border-t border-light-outline-variant py-6 px-4 md:px-6 text-center text-body-md text-light-on-surface-variant">
+    © 2026 PoshanSetu — Maratha Mandal Engineering College, Belagavi.
+  </footer>
+
+  <script>
+    const DEMO_RECORDS = {
+      "PS-2026-0104": { pid: "PS-2026-0104", cat: "Student", age: "Youth", baseScore: 2, postScore: 5, total: 5, baseDate: "12 Dec 2026", postDate: "22 Dec 2026", postDone: true },
+      "PS-2026-0218": { pid: "PS-2026-0218", cat: "Anganwadi Mother", age: "Middle Age", baseScore: 3, postScore: null, total: 5, baseDate: "18 Dec 2026", postDate: "Pending", postDone: false }
+    };
+
+    const LABELS = {
+      en: { brandName: "PoshanSetu", brandSub: "Community Nutrition", navHome: "Home", navAbout: "About Us", navLearning: "Nutrition Learning", navBaseline: "Baseline Survey", navQuiz: "Nutrition Quiz", navPost: "Post Survey", navProgress: "My Progress", navAdmin: "Admin Login", demoBanner: "Demo Data Mode — Google Apps Script backend is not connected yet. Sample IDs: PS-2026-0104 (Completed) or PS-2026-0218 (Baseline Only).", progTitle: "My Nutrition Progress", progSub: "Enter your Participant ID to view only your own baseline and post-programme survey results.", pidLabel: "Participant ID", btnCheckProgress: "View My Progress", lblPid: "Participant ID", lblCat: "Category", lblAge: "Age Group", pendingMsg: "Your baseline survey is completed. Please complete the post-programme survey to view your improvement.", btnTakePost: "Complete Post Survey", lblBaseScore: "Baseline Knowledge Score", lblPostScore: "Post-Survey Knowledge Score", lblImp: "Awareness Improvement", chartTitle: "Before & After Score Comparison" },
+      kn: { brandName: "ಪೋಷಣ್‌ಸೇತು", brandSub: "ಸಮುದಾಯ ಪೋಷಣೆ", navHome: "ಮುಖಪುಟ", navAbout: "ನಮ್ಮ ಬಗ್ಗೆ", navLearning: "ಪೋಷಣಾ ಕಲಿಕೆ", navBaseline: "ಮೂಲ ಸಮೀಕ್ಷೆ", navQuiz: "ಪೋಷಣಾ ರಸಪ್ರಶ್ನೆ", navPost: "ನಂತರದ ಸಮೀಕ್ಷೆ", navProgress: "ನನ್ನ ಪ್ರಗತಿ", navAdmin: "ನಿರ್ವಾಹಕ ಲಾಗಿನ್", demoBanner: "ಡೆಮೊ ಡೇಟಾ ಮೋಡ್ — Google Apps Script ಇನ್ನೂ ಸಂಪರ್ಕಗೊಂಡಿಲ್ಲ.", progTitle: "ನನ್ನ ಪೋಷಣಾ ಪ್ರಗತಿ", progSub: "ನಿಮ್ಮ ಮೂಲ ಮತ್ತು ನಂತರದ ಸಮೀಕ್ಷೆ ಫಲಿತಾಂಶಗಳನ್ನು ನೋಡಲು ನಿಮ್ಮ ಭಾಗವಹಿಸುವವರ ID ನಮೂದಿಸಿ.", pidLabel: "ಭಾಗವಹಿಸುವವರ ID", btnCheckProgress: "ನನ್ನ ಪ್ರಗತಿ ನೋಡಿ", lblPid: "ಭಾಗವಹಿಸುವವರ ID", lblCat: "ವರ್ಗ", lblAge: "ವಯೋಮಾನ", pendingMsg: "ನಿಮ್ಮ ಮೂಲ ಸಮೀಕ್ಷೆ ಪೂರ್ಣಗೊಂಡಿದೆ. ಪ್ರಗತಿಯನ್ನು ನೋಡಲು ದಯವಿಟ್ಟು ನಂತರದ ಸಮೀಕ್ಷೆಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಿ.", btnTakePost: "ನಂತರದ ಸಮೀಕ್ಷೆ ಪೂರ್ಣಗೊಳಿಸಿ", lblBaseScore: "ಮೂಲ ಸಮೀಕ್ಷೆ ಅಂಕ", lblPostScore: "ನಂತರದ ಸಮೀಕ್ಷೆ ಅಂಕ", lblImp: "ಜಾಗೃತಿ ಸುಧಾರಣೆ", chartTitle: "ಮೊದಲು ಮತ್ತು ನಂತರದ ಅಂಕಗಳ ಹೋಲಿಕೆ" }
+    };
+
+    let chartInstance = null;
+
+    function setLang(l) {
+      try { localStorage.setItem('poshansetu_lang', l); } catch (e) {}
+      document.body.classList.toggle('lang-kn', l === 'kn');
+      document.getElementById('btn-lang-en').className = l === 'en' ? 'px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm' : 'px-3 py-1 rounded-full text-light-on-surface-variant font-label text-label-sm';
+      document.getElementById('btn-lang-kn').className = l === 'kn' ? 'px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm' : 'px-3 py-1 rounded-full text-light-on-surface-variant font-label text-label-sm';
+      const dict = LABELS[l] || LABELS.en;
+      document.querySelectorAll('[data-i18n]').forEach(el => { const k = el.getAttribute('data-i18n'); if (dict[k]) el.textContent = dict[k]; });
+    }
+
+    function quickFill(id) {
+      document.getElementById('pid-search').value = id;
+      renderRecord(DEMO_RECORDS[id]);
+    }
+
+    function lookupProgress(e) {
+      e.preventDefault();
+      const id = document.getElementById('pid-search').value.trim().toUpperCase();
+      renderRecord(DEMO_RECORDS[id] || DEMO_RECORDS["PS-2026-0104"]);
+    }
+
+    function renderRecord(rec) {
+      document.getElementById('res-pid').textContent = rec.pid;
+      document.getElementById('res-cat').textContent = rec.cat;
+      document.getElementById('res-age').textContent = rec.age;
+      const basePct = Math.round((rec.baseScore / rec.total) * 100);
+      document.getElementById('res-base-score').textContent = `${rec.baseScore} / ${rec.total} (${basePct}%)`;
+      document.getElementById('res-base-date').textContent = 'Completed: ' + rec.baseDate;
+
+      document.getElementById('pending-post-alert').hidden = rec.postDone;
+
+      if (rec.postDone) {
+        const postPct = Math.round((rec.postScore / rec.total) * 100);
+        const diff = postPct - basePct;
+        document.getElementById('res-post-score').textContent = `${rec.postScore} / ${rec.total} (${postPct}%)`;
+        document.getElementById('res-post-date').textContent = 'Completed: ' + rec.postDate;
+        document.getElementById('res-imp').textContent = `+${diff}% (+${rec.postScore - rec.baseScore} pts)`;
+      } else {
+        document.getElementById('res-post-score').textContent = 'Pending';
+        document.getElementById('res-post-date').textContent = 'Not submitted yet';
+        document.getElementById('res-imp').textContent = '—';
+      }
+
+      const ctx = document.getElementById('progressChart').getContext('2d');
+      if (chartInstance) chartInstance.destroy();
+      chartInstance = new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: ['Baseline Survey', 'Post-Programme Survey'],
+          datasets: [{
+            label: 'Knowledge Score (%)',
+            data: [basePct, rec.postDone ? Math.round((rec.postScore / rec.total) * 100) : 0],
+            backgroundColor: ['#D97707', '#00552E'],
+            borderRadius: 10,
+            barThickness: 48
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: { y: { beginAtZero: true, max: 100, ticks: { callback: v => v + '%' } } },
+          plugins: { legend: { display: false } }
+        }
+      });
+    }
+
+    (function init() {
+      let saved = 'en';
+      try { saved = localStorage.getItem('poshansetu_lang') || 'en'; } catch (e) {}
+      setLang(saved);
+      renderRecord(DEMO_RECORDS["PS-2026-0104"]);
+    })();
+  </script>
+
+
+</body></html>

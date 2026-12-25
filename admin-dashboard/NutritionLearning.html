@@ -1,0 +1,403 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nutrition Learning &amp; Quiz — PoshanSetu</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97707',
+        'accent-soft': '#FFEDE3',
+        'on-accent-soft': '#4D2600',
+        'success': '#1C6C41',
+        'success-container': '#E7F4EB',
+        'on-success-container': '#00391D',
+        'warning': '#B56100',
+        'warning-container': '#FFDCC3',
+        'on-warning-container': '#4D2600',
+        'light-primary': '#00552E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1F6E43',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#3E4943',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E7F4EB',
+        'light-on-secondary-container': '#131E19',
+        'light-tertiary': '#904D00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDCC3',
+        'light-on-tertiary-container': '#2F1500',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#FBF9F3',
+        'light-on-background': '#1B1C19',
+        'light-surface': '#FBF9F3',
+        'light-surface-dim': '#DCDAD4',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3EE',
+        'light-surface-container': '#F0EEE8',
+        'light-surface-container-high': '#EAE8E2',
+        'light-surface-container-highest': '#E4E2DD',
+        'light-on-surface': '#1B1C19',
+        'light-surface-variant': '#DBE5DA',
+        'light-on-surface-variant': '#404941',
+        'light-outline': '#707A70',
+        'light-outline-variant': '#BFC9BF',
+        'light-inverse-surface': '#30312D',
+        'light-inverse-on-surface': '#F2F1EB',
+        'light-inverse-primary': '#8AD7A3',
+        'dark-primary': '#8AD7A3',
+        'dark-on-primary': '#00391D',
+        'dark-primary-container': '#1F6E43',
+        'dark-on-primary-container': '#C2FFD2',
+        'dark-secondary': '#BDCAC1',
+        'dark-on-secondary': '#27332D',
+        'dark-secondary-container': '#404C45',
+        'dark-on-secondary-container': '#E7F4EB',
+        'dark-tertiary': '#FFB77D',
+        'dark-on-tertiary': '#4D2600',
+        'dark-tertiary-container': '#6E3900',
+        'dark-on-tertiary-container': '#FFDCC3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131410',
+        'dark-on-background': '#E4E2DD',
+        'dark-surface': '#131410',
+        'dark-surface-dim': '#131410',
+        'dark-surface-bright': '#393936',
+        'dark-surface-container-lowest': '#0E0F0B',
+        'dark-surface-container-low': '#1B1C19',
+        'dark-surface-container': '#1F201C',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#353531',
+        'dark-on-surface': '#E4E2DD',
+        'dark-surface-variant': '#404941',
+        'dark-on-surface-variant': '#BFC9BF',
+        'dark-outline': '#89938A',
+        'dark-outline-variant': '#404941',
+        'dark-inverse-surface': '#E4E2DD',
+        'dark-inverse-on-surface': '#30312D',
+        'dark-inverse-primary': '#1C6C41',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    body.lang-kn { font-family: 'Noto Sans Kannada', 'Instrument Sans', sans-serif; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Shared Navigation Header -->
+  <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-4 md:px-6 h-18 py-3 flex items-center justify-between gap-4">
+      <a href="../home/Home.html" class="flex items-center gap-3 shrink-0">
+        <span class="w-10 h-10 rounded-xl bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">eco</span>
+        </span>
+        <div class="flex flex-col">
+          <span class="font-headline text-headline-sm text-light-primary leading-none" data-i18n="brandName">PoshanSetu</span>
+          <span class="text-label-sm text-light-on-surface-variant" data-i18n="brandSub">Community Nutrition</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-1" aria-label="Main Navigation">
+        <a href="../home/Home.html" class="px-3 py-2 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg" data-i18n="navHome">Home</a>
+        <a href="../home/Home.html#about" class="px-3 py-2 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg" data-i18n="navAbout">About Us</a>
+        <a href="../nutrition-learning/NutritionLearning.html" class="px-3 py-2 rounded-full bg-light-secondary-container text-light-primary font-label text-label-lg" data-i18n="navLearning">Nutrition Learning</a>
+        <a href="../baseline-survey/BaselineSurvey.html" class="px-3 py-2 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg" data-i18n="navBaseline">Baseline Survey</a>
+        <a href="#quiz" class="px-3 py-2 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg" data-i18n="navQuiz">Nutrition Quiz</a>
+        <a href="../baseline-survey/BaselineSurvey.html#post-survey" class="px-3 py-2 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg" data-i18n="navPost">Post Survey</a>
+        <a href="../my-progress/MyProgress.html" class="px-3 py-2 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg" data-i18n="navProgress">My Progress</a>
+        <a href="../admin-dashboard/AdminDashboard.html" class="px-3 py-2 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg" data-i18n="navAdmin">Admin Login</a>
+      </nav>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <div class="inline-flex items-center rounded-full bg-light-surface-container p-1 border border-light-outline-variant" role="group" aria-label="Language Selector">
+          <button type="button" id="btn-lang-en" onclick="setLang(&#39;en&#39;)" class="px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">EN</button>
+          <button type="button" id="btn-lang-kn" onclick="setLang(&#39;kn&#39;)" class="px-3 py-1 rounded-full text-light-on-surface-variant font-label text-label-sm">ಕನ್ನಡ</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 md:px-6 py-8 md:py-12 flex flex-col gap-10">
+
+    <!-- Learning Header & Age Group Filter -->
+    <section class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+      <div>
+        <h1 class="font-headline text-headline-lg text-light-on-surface" data-i18n="learnTitle">Interactive Nutrition Learning</h1>
+        <p class="text-body-lg text-light-on-surface-variant" data-i18n="learnSub">10 practical community topics using everyday local foods. Choose your age group or explore all topics.</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <button type="button" onclick="filterTopics(&#39;All&#39;)" data-filter="All" class="filter-pill px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">All Topics</button>
+        <button type="button" onclick="filterTopics(&#39;Young&#39;)" data-filter="Young" class="filter-pill px-4 py-2 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">Young</button>
+        <button type="button" onclick="filterTopics(&#39;Youth&#39;)" data-filter="Youth" class="filter-pill px-4 py-2 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">Youth</button>
+        <button type="button" onclick="filterTopics(&#39;Middle Age&#39;)" data-filter="Middle Age" class="filter-pill px-4 py-2 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">Middle Age</button>
+        <button type="button" onclick="filterTopics(&#39;Old Age&#39;)" data-filter="Old Age" class="filter-pill px-4 py-2 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">Old Age</button>
+      </div>
+    </section>
+
+    <!-- 10 Topic Cards Grid -->
+    <section id="topics-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></section>
+
+    <!-- CTA to Quiz -->
+    <div class="flex justify-center">
+      <a href="#quiz" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-light-tertiary text-light-on-tertiary font-label text-label-lg shadow-sm hover:bg-on-accent-soft transition-colors duration-state-change">
+        <span class="material-symbols-outlined" aria-hidden="true">quiz</span>
+        <span data-i18n="ctaGoQuiz">Test Your Understanding in the Nutrition Quiz</span>
+      </a>
+    </div>
+
+    <!-- Interactive Nutrition Quiz Section -->
+    <section id="quiz" class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant p-6 md:p-10 shadow-sm flex flex-col gap-6">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b border-light-outline-variant pb-4">
+        <div>
+          <h2 class="font-headline text-headline-lg text-light-on-surface" data-i18n="quizTitle">Nutrition Practice Quiz</h2>
+          <p class="text-body-md text-light-on-surface-variant" data-i18n="quizSub">Instant feedback with explanations. Quiz scores are kept separate from baseline and post-survey scores.</p>
+        </div>
+        <span class="px-3.5 py-1.5 rounded-full bg-accent-soft text-on-accent-soft font-mono text-mono-md" id="quiz-progress-pill">1 / 4</span>
+      </div>
+
+      <div id="quiz-active" class="flex flex-col gap-5">
+        <h3 class="font-headline text-headline-md text-light-on-surface" id="quiz-q-text">Question</h3>
+        <div id="quiz-options" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+        <div id="quiz-feedback" hidden class="p-4 rounded-lg border flex flex-col gap-1"></div>
+        <div class="flex justify-end">
+          <button type="button" id="quiz-next-btn" hidden onclick="nextQuizQ()" class="px-6 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">Next Question</button>
+        </div>
+      </div>
+
+      <div id="quiz-result" hidden class="py-6 flex flex-col items-center text-center gap-4">
+        <span class="w-14 h-14 rounded-full bg-light-secondary-container text-light-primary inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">emoji_events</span>
+        </span>
+        <h3 class="font-headline text-headline-lg text-light-on-surface" id="quiz-final-score">You scored 4 / 4!</h3>
+        <p class="text-body-lg text-light-on-surface-variant max-w-md" data-i18n="quizDoneNote">Great job! Once you finish learning, take the Post-Programme Survey to record your official awareness improvement.</p>
+        <div class="flex flex-wrap gap-3">
+          <button type="button" onclick="restartQuiz()" class="px-6 py-3 rounded-full border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low" data-i18n="btnRestartQuiz">Restart Quiz</button>
+          <a href="../baseline-survey/BaselineSurvey.html#post-survey" class="px-6 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg" data-i18n="btnGoPost">Take Post-Programme Survey</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-light-surface-container-low border-t border-light-outline-variant py-6 px-4 md:px-6 text-center text-body-md text-light-on-surface-variant">
+    © 2026 PoshanSetu — Maratha Mandal Engineering College, Belagavi.
+  </footer>
+
+  <script data-stitch-original-script="80b6ddc21c9aea84===../../images/topic_balanced_diet.jpg|||80b6ddc21c9aea84===../../images/topic_balanced_diet.jpg|||b5bce1b99fe4fbbd===../../images/topic_fruits_veg.jpg|||80b6ddc21c9aea84===../../images/topic_balanced_diet.jpg|||b5bce1b99fe4fbbd===../../images/topic_fruits_veg.jpg|||360cd4d684de8123===../../images/topic_iron_hydration.jpg|||360cd4d684de8123===../../images/topic_iron_hydration.jpg|||80b6ddc21c9aea84===../../images/topic_balanced_diet.jpg|||360cd4d684de8123===../../images/topic_iron_hydration.jpg|||b5bce1b99fe4fbbd===../../images/topic_fruits_veg.jpg">
+    const TOPICS = [
+      { id: 1, age: "Young", img: "https://lh3.googleusercontent.com/aida/ALJJyrDoC5mJepKVjZVRn6n3NWdDwX_3G7xS6FRRcf8PqeVYShaOCGxFTfxB4KoiyNwhLGs6ZBQiB5j8zNS2EVKsTLIM7SVp-t-cvBJ8CtkFvIvYb98cLkXtfsQO7UT9H5Vt84r80rXqyHb4_69YHfMv3KQFbeKqKx3CvXmKZyVm2Tb8v7MRZcwY9A4q55blaRe8y_fdVxxrQRshe0w4201HDzkF3ry2UtaSjS931088qSHdH31hBzez9q6Y0NhYOA", icon: "eco", enTitle: "What is Nutrition?", knTitle: "ಪೋಷಣೆ ಎಂದರೇನು?", enDesc: "Nutrition is how our body gets energy and building blocks from food to grow, stay active, and fight illness.", knDesc: "ದೇಹಕ್ಕೆ ಶಕ್ತಿ, ಬೆಳವಣಿಗೆ ಮತ್ತು ರೋಗನಿರೋಧಕ ಶಕ್ತಿ ನೀಡುವ ಆಹಾರದ ಗುಣವೇ ಪೋಷಣೆ.", enTip: "Tip: Eat colourful natural foods every day.", knTip: "ಸಲಹೆ: ಪ್ರತಿದಿನ ನೈಸರ್ಗಿಕ ಬಣ್ಣದ ಆಹಾರ ಸೇವಿಸಿ." },
+      { id: 2, age: "Middle Age", img: "https://lh3.googleusercontent.com/aida/ALJJyrDoC5mJepKVjZVRn6n3NWdDwX_3G7xS6FRRcf8PqeVYShaOCGxFTfxB4KoiyNwhLGs6ZBQiB5j8zNS2EVKsTLIM7SVp-t-cvBJ8CtkFvIvYb98cLkXtfsQO7UT9H5Vt84r80rXqyHb4_69YHfMv3KQFbeKqKx3CvXmKZyVm2Tb8v7MRZcwY9A4q55blaRe8y_fdVxxrQRshe0w4201HDzkF3ry2UtaSjS931088qSHdH31hBzez9q6Y0NhYOA", icon: "restaurant", enTitle: "Balanced Diet", knTitle: "ಸಮತೋಲಿತ ಆಹಾರ", enDesc: "A balanced plate includes grains (rice/roti/ragi), protein (dal/eggs), vegetables, curd, and fruit.", knDesc: "ಸಮತೋಲಿತ ತಟ್ಟೆಯಲ್ಲಿ ಧಾನ್ಯಗಳು, ಬೇಳೆಕಾಳು, ತರಕಾರಿ, ಮೊಸರು ಮತ್ತು ಹಣ್ಣುಗಳಿರಬೇಕು.", enTip: "Tip: Fill half your plate with vegetables.", knTip: "ಸಲಹೆ: ತಟ್ಟೆಯ ಅರ್ಧಭಾಗ ತರಕಾರಿಯಿಂದಿರಲಿ." },
+      { id: 3, age: "Young", img: "https://lh3.googleusercontent.com/aida/ALJJyrDxNBIjX3FPfs2r7GprJgcfyYLYI4hX3T5_6r0TEKKe1FLCBLD6O-uX0LzNgiMph2J0rHbD7L0sMjzSoPYUTOlm5pV4G9PFNcnJHjNPS0USsG69JYkijgRHIxFcgcybCELIdiB-lywo1ml-1VyH2vF7IKnJA0XO-55ae3aw4Qb8LKU3cYKG7GtQ4eCMeqlIoL_wPe0NQQROuDpkjptnH_3gIKvuKqKu-ds5u0V4iLspSoOSd2I5mVLlh6E", icon: "nutrition", enTitle: "Fruits & Vegetables", knTitle: "ಹಣ್ಣು ಮತ್ತು ತರಕಾರಿಗಳು", enDesc: "Seasonal fruits like guava, banana, papaya, and leafy greens give essential vitamins and fibre.", knDesc: "ಪೇರಲೆ, ಬಾಳೆಹಣ್ಣು, ಪಪ್ಪಾಯಿ ಮತ್ತು ಸೊಪ್ಪುಗಳು ವಿಟಮಿನ್ ಮತ್ತು ನಾರಿನಾಂಶ ನೀಡುತ್ತವೆ.", enTip: "Tip: Wash fruits well and eat whole.", knTip: "ಸಲಹೆ: ಹಣ್ಣುಗಳನ್ನು ಚೆನ್ನಾಗಿ ತೊಳೆದು ತಿನ್ನಿ." },
+      { id: 4, age: "Youth", img: "https://lh3.googleusercontent.com/aida/ALJJyrDoC5mJepKVjZVRn6n3NWdDwX_3G7xS6FRRcf8PqeVYShaOCGxFTfxB4KoiyNwhLGs6ZBQiB5j8zNS2EVKsTLIM7SVp-t-cvBJ8CtkFvIvYb98cLkXtfsQO7UT9H5Vt84r80rXqyHb4_69YHfMv3KQFbeKqKx3CvXmKZyVm2Tb8v7MRZcwY9A4q55blaRe8y_fdVxxrQRshe0w4201HDzkF3ry2UtaSjS931088qSHdH31hBzez9q6Y0NhYOA", icon: "egg_alt", enTitle: "Proteins & Their Importance", knTitle: "ಪ್ರೋಟೀನ್ ಮಹತ್ವ", enDesc: "Proteins build muscles, repair tissues, and support growth. Found in dal, sprouts, milk, curd, groundnuts, and eggs.", knDesc: "ಬೇಳೆ, ಮೊಳಕೆ ಕಾಳು, ಹಾಲು, ಶೇಂಗಾ ಮತ್ತು ಮೊಟ್ಟೆಯಲ್ಲಿರುವ ಪ್ರೋಟೀನ್ ದೇಹದ ಬೆಳವಣಿಗೆಗೆ ಅಗತ್ಯ.", enTip: "Tip: Add a bowl of dal or sprouts daily.", knTip: "ಸಲಹೆ: ಪ್ರತಿದಿನ ಬೇಳೆ ಅಥವಾ ಮೊಳಕೆ ಕಾಳು ಸೇವಿಸಿ." },
+      { id: 5, age: "Middle Age", img: "https://lh3.googleusercontent.com/aida/ALJJyrDxNBIjX3FPfs2r7GprJgcfyYLYI4hX3T5_6r0TEKKe1FLCBLD6O-uX0LzNgiMph2J0rHbD7L0sMjzSoPYUTOlm5pV4G9PFNcnJHjNPS0USsG69JYkijgRHIxFcgcybCELIdiB-lywo1ml-1VyH2vF7IKnJA0XO-55ae3aw4Qb8LKU3cYKG7GtQ4eCMeqlIoL_wPe0NQQROuDpkjptnH_3gIKvuKqKu-ds5u0V4iLspSoOSd2I5mVLlh6E", icon: "local_florist", enTitle: "Vitamins & Minerals", knTitle: "ವಿಟಮಿನ್ ಮತ್ತು ಖನಿಜಗಳು", enDesc: "Micronutrients protect eyesight, skin, and bones. Carrots, spinach, ragi, and milk are rich local sources.", knDesc: "ಕ್ಯಾರೆಟ್, ಪಾಲಕ್, ರಾಗಿ ಮತ್ತು ಹಾಲು ಕಣ್ಣು, ಚರ್ಮ ಮತ್ತು ಮೂಳೆಗಳನ್ನು ರಕ್ಷಿಸುತ್ತವೆ.", enTip: "Tip: Include ragi or milk for calcium.", knTip: "ಸಲಹೆ: ಕ್ಯಾಲ್ಸಿಯಂಗಾಗಿ ರಾಗಿ ಮತ್ತು ಹಾಲು ಬಳಸಿ." },
+      { id: 6, age: "Youth", img: "https://lh3.googleusercontent.com/aida/ALJJyrCSv3Nyy5QHylcnEImFtkta7rQY8b8HBhHvberWADTPPAc0HEsFNuykIpYh-KiM7lPuc-_1ePizdkPxrI62CTaJ4rL2-yLgcxQZ6mmZ5QXAf2jDWfD1D1pS9z_PVq21va8NJ2kidqVtqLcpfoScuU8BmwDIWho6K9yiCZjM9-n-wkvJ7gPOsE5XBh9WDVGBh2sin_SzHrOS32lQLWE0trXTV6HxTV75u4AmlpbLjp8m10QR-ohragUIUPGA-kM", icon: "bloodtype", enTitle: "Iron & Anaemia Awareness", knTitle: "ಕಬ್ಬಿಣಾಂಶ ಮತ್ತು ರಕ್ತಹೀನತೆ", enDesc: "Low iron causes tiredness and poor focus. Eat spinach, drumstick leaves, jaggery, and pair with lemon.", knDesc: "ಕಬ್ಬಿಣಾಂಶ ಕೊರತೆಯಿಂದ ದಣಿವು ಉಂಟಾಗುತ್ತದೆ. ಸೊಪ್ಪು, ಬೆಲ್ಲವನ್ನು ನಿಂಬೆರಸದೊಂದಿಗೆ ಸೇವಿಸಿ.", enTip: "Tip: Avoid tea/coffee right after meals.", knTip: "ಸಲಹೆ: ಊಟದ ತಕ್ಷಣ ಚಹಾ/ಕಾಫಿ ಕುಡಿಯಬೇಡಿ." },
+      { id: 7, age: "Old Age", img: "https://lh3.googleusercontent.com/aida/ALJJyrCSv3Nyy5QHylcnEImFtkta7rQY8b8HBhHvberWADTPPAc0HEsFNuykIpYh-KiM7lPuc-_1ePizdkPxrI62CTaJ4rL2-yLgcxQZ6mmZ5QXAf2jDWfD1D1pS9z_PVq21va8NJ2kidqVtqLcpfoScuU8BmwDIWho6K9yiCZjM9-n-wkvJ7gPOsE5XBh9WDVGBh2sin_SzHrOS32lQLWE0trXTV6HxTV75u4AmlpbLjp8m10QR-ohragUIUPGA-kM", icon: "water_drop", enTitle: "Importance of Drinking Water", knTitle: "ನೀರು ಕುಡಿಯುವ ಮಹತ್ವ", enDesc: "Clean water aids digestion, keeps joints comfortable, and prevents dehydration—especially for elders and students.", knDesc: "ಶುದ್ಧ ನೀರು ಜೀರ್ಣಕ್ರಿಯೆಗೆ ಮತ್ತು ನಿರ್ಜಲೀಕರಣ ತಡೆಯಲು ಪ್ರತಿಯೊಬ್ಬರಿಗೂ ಅತ್ಯಗತ್ಯ.", enTip: "Tip: Drink 6–8 glasses of safe water daily.", knTip: "ಸಲಹೆ: ದಿನಕ್ಕೆ 6–8 ಲೋಟ ಶುದ್ಧ ನೀರು ಕುಡಿಯಿರಿ." },
+      { id: 8, age: "Old Age", img: "https://lh3.googleusercontent.com/aida/ALJJyrDoC5mJepKVjZVRn6n3NWdDwX_3G7xS6FRRcf8PqeVYShaOCGxFTfxB4KoiyNwhLGs6ZBQiB5j8zNS2EVKsTLIM7SVp-t-cvBJ8CtkFvIvYb98cLkXtfsQO7UT9H5Vt84r80rXqyHb4_69YHfMv3KQFbeKqKx3CvXmKZyVm2Tb8v7MRZcwY9A4q55blaRe8y_fdVxxrQRshe0w4201HDzkF3ry2UtaSjS931088qSHdH31hBzez9q6Y0NhYOA", icon: "schedule", enTitle: "Healthy Eating Habits", knTitle: "ಆರೋಗ್ಯಕರ ಆಹಾರ ಅಭ್ಯಾಸಗಳು", enDesc: "Eat meals on time, chew food slowly, never skip breakfast, and keep dinner light for restful sleep.", knDesc: "ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ ಊಟ ಮಾಡಿ, ನಿಧಾನವಾಗಿ ಅಗಿದು ತಿನ್ನಿ ಮತ್ತು ಬೆಳಗಿನ ತಿಂಡಿ ಬಿಡಬೇಡಿ.", enTip: "Tip: Eat dinner 2 hours before sleep.", knTip: "ಸಲಹೆ: ಮಲಗುವ 2 ಗಂಟೆ ಮುಂಚೆ ರಾತ್ರಿ ಊಟ ಮಾಡಿ." },
+      { id: 9, age: "Middle Age", img: "https://lh3.googleusercontent.com/aida/ALJJyrCSv3Nyy5QHylcnEImFtkta7rQY8b8HBhHvberWADTPPAc0HEsFNuykIpYh-KiM7lPuc-_1ePizdkPxrI62CTaJ4rL2-yLgcxQZ6mmZ5QXAf2jDWfD1D1pS9z_PVq21va8NJ2kidqVtqLcpfoScuU8BmwDIWho6K9yiCZjM9-n-wkvJ7gPOsE5XBh9WDVGBh2sin_SzHrOS32lQLWE0trXTV6HxTV75u4AmlpbLjp8m10QR-ohragUIUPGA-kM", icon: "clean_hands", enTitle: "Food Hygiene & Safety", knTitle: "ಆಹಾರ ಸ್ವಚ್ಛತೆ ಮತ್ತು ಸುರಕ್ಷತೆ", enDesc: "Wash hands with soap before eating, cover cooked food, and wash vegetables in clean water.", knDesc: "ಊಟದ ಮೊದಲು ಸಾಬೂನಿನಿಂದ ಕೈ ತೊಳೆಯಿರಿ ಮತ್ತು ಬೇಯಿಸಿದ ಆಹಾರವನ್ನು ಮುಚ್ಚಿಡಿ.", enTip: "Tip: Always store drinking water covered.", knTip: "ಸಲಹೆ: ಕುಡಿಯುವ ನೀರನ್ನು ಸದಾ ಮುಚ್ಚಿಡಿ." },
+      { id: 10, age: "Young", img: "https://lh3.googleusercontent.com/aida/ALJJyrDxNBIjX3FPfs2r7GprJgcfyYLYI4hX3T5_6r0TEKKe1FLCBLD6O-uX0LzNgiMph2J0rHbD7L0sMjzSoPYUTOlm5pV4G9PFNcnJHjNPS0USsG69JYkijgRHIxFcgcybCELIdiB-lywo1ml-1VyH2vF7IKnJA0XO-55ae3aw4Qb8LKU3cYKG7GtQ4eCMeqlIoL_wPe0NQQROuDpkjptnH_3gIKvuKqKu-ds5u0V4iLspSoOSd2I5mVLlh6E", icon: "compare", enTitle: "Healthy vs Unhealthy Food", knTitle: "ಆರೋಗ್ಯಕರ vs ಅನಾರೋಗ್ಯಕರ ಆಹಾರ", enDesc: "Fresh home-cooked meals nourish your body, while sugary drinks, excess salt, and packaged chips drain energy.", knDesc: "ಮನೆಯ ತಾಜಾ ಊಟ ಶಕ್ತಿ ನೀಡುತ್ತದೆ; ಪ್ಯಾಕೆಟ್ ಚಿಪ್ಸ್ ಮತ್ತು ಸೋಡಾ ಆರೋಗ್ಯಕ್ಕೆ ಹಾನಿಕರ.", enTip: "Tip: Swap chips for roasted groundnuts.", knTip: "ಸಲಹೆ: ಚಿಪ್ಸ್ ಬದಲು ಹುರಿದ ಶೇಂಗಾ ತಿನ್ನಿ." }
+    ];
+
+    const QUIZ = [
+      { en: "Which vitamin helps our body absorb iron from leafy greens?", kn: "ಹಸಿರು ಸೊಪ್ಪಿನಿಂದ ಕಬ್ಬಿಣಾಂಶ ಹೀರಿಕೊಳ್ಳಲು ಯಾವ ವಿಟಮಿನ್ ನೆರವಾಗುತ್ತದೆ?", optsEn: ["Vitamin C (Lemon / Amla)", "Vitamin D only", "Excess Salt", "Refined Sugar"], optsKn: ["ವಿಟಮಿನ್ C (ನಿಂಬೆ / ನೆಲ್ಲಿಕಾಯಿ)", "ವಿಟಮಿನ್ D ಮಾತ್ರ", "ಹೆಚ್ಚು ಉಪ್ಪು", "ಸಕ್ಕರೆ"], ans: 0, expEn: "Vitamin C from lemon or amla converts plant iron into a form the body absorbs easily.", expKn: "ನಿಂಬೆ ಅಥವಾ ನೆಲ್ಲಿಕಾಯಿಯಲ್ಲಿರುವ ವಿಟಮಿನ್ C ಕಬ್ಬಿಣಾಂಶ ಹೀರಿಕೊಳ್ಳಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ." },
+      { en: "Which combination makes a balanced everyday Indian meal?", kn: "ಸಮತೋಲಿತ ದೈನಂದಿನ ಊಟದಲ್ಲಿ ಏನಿರಬೇಕು?", optsEn: ["Only white rice and pickle", "Grains, dal/pulses, vegetables, and fruit", "Chips and cold drink", "Tea and biscuits"], optsKn: ["ಅನ್ನ ಮತ್ತು ಉಪ್ಪಿನಕಾಯಿ ಮಾತ್ರ", "ಧಾನ್ಯ, ಬೇಳೆ, ತರಕಾರಿ ಮತ್ತು ಹಣ್ಣು", "ಚಿಪ್ಸ್ ಮತ್ತು ತಂಪು ಪಾನೀಯ", "ಚಹಾ ಮತ್ತು ಬಿಸ್ಕತ್ತು"], ans: 1, expEn: "Combining grains, pulses, vegetables, and fruit covers energy, protein, and micronutrients.", expKn: "ಧಾನ್ಯ, ಬೇಳೆ, ತರಕಾರಿ ಮತ್ತು ಹಣ್ಣುಗಳು ಸಂಪೂರ್ಣ ಪೋಷಣೆ ನೀಡುತ್ತವೆ." },
+      { en: "How many glasses of clean water are recommended daily?", kn: "ಪ್ರತಿದಿನ ಎಷ್ಟು ಲೋಟ ಶುದ್ಧ ನೀರು ಕುಡಿಯಲು ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ?", optsEn: ["1–2 glasses", "6–8 glasses", "Only after sweets", "None"], optsKn: ["1–2 ಲೋಟ", "6–8 ಲೋಟ", "ಸಿಹಿ ತಿಂದ ನಂತರ ಮಾತ್ರ", "ಯಾವುದೂ ಇಲ್ಲ"], ans: 1, expEn: "Drinking 6–8 glasses of safe water keeps digestion smooth and prevents fatigue.", expKn: "ದಿನಕ್ಕೆ 6–8 ಲೋಟ ನೀರು ಕುಡಿಯುವುದರಿಂದ ಜೀರ್ಣಕ್ರಿಯೆ ಉತ್ತಮವಾಗಿರುತ್ತದೆ." },
+      { en: "Which is a healthy local snack for school students and youth?", kn: "ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಯುವಜನರಿಗೆ ಆರೋಗ್ಯಕರ ಸ್ಥಳೀಯ ತಿಂಡಿ ಯಾವುದು?", optsEn: ["Boiled chana or sprouts", "Deep-fried street chips", "Sugary soda", "Cream biscuits"], optsKn: ["ಬೇಯಿಸಿದ ಕಡಲೆ ಅಥವಾ ಮೊಳಕೆ ಕಾಳು", "ಎಣ್ಣೆಯಲ್ಲಿ ಕರಿದ ಚಿಪ್ಸ್", "ಸಕ್ಕರೆ ಸೋಡಾ", "ಕ್ರೀಮ್ ಬಿಸ್ಕತ್ತು"], ans: 0, expEn: "Sprouts and boiled chana provide protein and steady energy without excess salt or oil.", expKn: "ಮೊಳಕೆ ಕಾಳು ಮತ್ತು ಕಡಲೆ ಪ್ರೋಟೀನ್ ಹಾಗೂ ಉತ್ತಮ ಶಕ್ತಿ ನೀಡುತ್ತವೆ." }
+    ];
+
+    let lang = 'en';
+    let ageFilter = 'All';
+    let qIdx = 0;
+    let qScore = 0;
+    let answered = false;
+
+    const NAV_LABELS = {
+      en: { brandName: "PoshanSetu", brandSub: "Community Nutrition", navHome: "Home", navAbout: "About Us", navLearning: "Nutrition Learning", navBaseline: "Baseline Survey", navQuiz: "Nutrition Quiz", navPost: "Post Survey", navProgress: "My Progress", navAdmin: "Admin Login", learnTitle: "Interactive Nutrition Learning", learnSub: "10 practical community topics using everyday local foods. Choose your age group or explore all topics.", ctaGoQuiz: "Test Your Understanding in the Nutrition Quiz", quizTitle: "Nutrition Practice Quiz", quizSub: "Instant feedback with explanations. Quiz scores are kept separate from baseline and post-survey scores.", quizDoneNote: "Great job! Once you finish learning, take the Post-Programme Survey to record your official awareness improvement.", btnRestartQuiz: "Restart Quiz", btnGoPost: "Take Post-Programme Survey" },
+      kn: { brandName: "ಪೋಷಣ್‌ಸೇತು", brandSub: "ಸಮುದಾಯ ಪೋಷಣೆ", navHome: "ಮುಖಪುಟ", navAbout: "ನಮ್ಮ ಬಗ್ಗೆ", navLearning: "ಪೋಷಣಾ ಕಲಿಕೆ", navBaseline: "ಮೂಲ ಸಮೀಕ್ಷೆ", navQuiz: "ಪೋಷಣಾ ರಸಪ್ರಶ್ನೆ", navPost: "ನಂತರದ ಸಮೀಕ್ಷೆ", navProgress: "ನನ್ನ ಪ್ರಗತಿ", navAdmin: "ನಿರ್ವಾಹಕ ಲಾಗಿನ್", learnTitle: "ಸಂವಾದಾತ್ಮಕ ಪೋಷಣಾ ಕಲಿಕೆ", learnSub: "ದೈನಂದಿನ ಸ್ಥಳೀಯ ಆಹಾರಗಳೊಂದಿಗೆ 10 ಪ್ರಾಯೋಗಿಕ ಪೋಷಣಾ ವಿಷಯಗಳು.", ctaGoQuiz: "ಪೋಷಣಾ ರಸಪ್ರಶ್ನೆಯಲ್ಲಿ ನಿಮ್ಮ ಜ್ಞಾನವನ್ನು ಪರೀಕ್ಷಿಸಿ", quizTitle: "ಪೋಷಣಾ ಅಭ್ಯಾಸ ರಸಪ್ರಶ್ನೆ", quizSub: "ತಕ್ಷಣದ ಪ್ರತಿಕ್ರಿಯೆ ಮತ್ತು ವಿವರಣೆ. ರಸಪ್ರಶ್ನೆ ಅಂಕಗಳನ್ನು ಸಮೀಕ್ಷೆಯಿಂದ ಪ್ರತ್ಯೇಕವಾಗಿಡಲಾಗುತ್ತದೆ.", quizDoneNote: "ಅಭಿನಂದನೆಗಳು! ಕಲಿಕೆ ಪೂರ್ಣಗೊಂಡ ನಂತರ ನಂತರದ ಸಮೀಕ್ಷೆ ತೆಗೆದುಕೊಳ್ಳಿ.", btnRestartQuiz: "ಮತ್ತೆ ಪ್ರಾರಂಭಿಸಿ", btnGoPost: "ನಂತರದ ಸಮೀಕ್ಷೆ ತೆಗೆದುಕೊಳ್ಳಿ" }
+    };
+
+    function setLang(l) {
+      lang = l;
+      try { localStorage.setItem('poshansetu_lang', l); } catch (e) {}
+      document.body.classList.toggle('lang-kn', l === 'kn');
+      document.getElementById('btn-lang-en').className = l === 'en' ? 'px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm' : 'px-3 py-1 rounded-full text-light-on-surface-variant font-label text-label-sm';
+      document.getElementById('btn-lang-kn').className = l === 'kn' ? 'px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm' : 'px-3 py-1 rounded-full text-light-on-surface-variant font-label text-label-sm';
+      const dict = NAV_LABELS[l] || NAV_LABELS.en;
+      document.querySelectorAll('[data-i18n]').forEach(el => { const k = el.getAttribute('data-i18n'); if (dict[k]) el.textContent = dict[k]; });
+      renderTopics();
+      renderQuiz();
+    }
+
+    function filterTopics(f) {
+      ageFilter = f;
+      document.querySelectorAll('.filter-pill').forEach(b => {
+        const active = b.getAttribute('data-filter') === f;
+        b.className = active
+          ? 'filter-pill px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm'
+          : 'filter-pill px-4 py-2 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm';
+      });
+      renderTopics();
+    }
+
+    function renderTopics() {
+      const grid = document.getElementById('topics-grid');
+      grid.innerHTML = '';
+      const list = ageFilter === 'All' ? TOPICS : TOPICS.filter(t => t.age === ageFilter);
+      list.forEach(t => {
+        const card = document.createElement('article');
+        card.className = 'bg-light-surface-container-lowest rounded-lg border border-light-outline-variant overflow-hidden shadow-sm flex flex-col';
+        card.innerHTML = `
+          <img src="${t.img}" alt="${t.enTitle}" class="w-full h-40 object-cover">
+          <div class="p-5 flex-1 flex flex-col justify-between gap-3">
+            <div class="flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container text-label-sm">${t.age}</span>
+                <span class="material-symbols-outlined text-light-primary" aria-hidden="true">${t.icon}</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-light-on-surface">${lang === 'kn' ? t.knTitle : t.enTitle}</h3>
+              <p class="text-body-md text-light-on-surface-variant">${lang === 'kn' ? t.knDesc : t.enDesc}</p>
+            </div>
+            <div class="p-3 rounded-md bg-accent-soft text-on-accent-soft text-body-md font-title">${lang === 'kn' ? t.knTip : t.enTip}</div>
+          </div>`;
+        grid.appendChild(card);
+      });
+    }
+
+    function renderQuiz() {
+      const q = QUIZ[qIdx];
+      document.getElementById('quiz-progress-pill').textContent = (qIdx + 1) + ' / ' + QUIZ.length;
+      document.getElementById('quiz-q-text').textContent = lang === 'kn' ? q.kn : q.en;
+      const opts = lang === 'kn' ? q.optsKn : q.optsEn;
+      const box = document.getElementById('quiz-options');
+      box.innerHTML = '';
+      answered = false;
+      document.getElementById('quiz-feedback').hidden = true;
+      document.getElementById('quiz-next-btn').hidden = true;
+      opts.forEach((o, i) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'text-left p-4 rounded-lg border-2 border-light-outline-variant bg-light-surface-container-lowest hover:border-light-primary font-title text-title-md text-light-on-surface transition-colors duration-state-change';
+        btn.textContent = o;
+        btn.onclick = () => selectQuizOpt(i, btn);
+        box.appendChild(btn);
+      });
+    }
+
+    function selectQuizOpt(idx, btn) {
+      if (answered) return;
+      answered = true;
+      const q = QUIZ[qIdx];
+      const correct = idx === q.ans;
+      if (correct) qScore++;
+      const fb = document.getElementById('quiz-feedback');
+      fb.hidden = false;
+      fb.className = correct
+        ? 'p-4 rounded-lg border border-light-primary bg-success-container text-on-success-container flex flex-col gap-1'
+        : 'p-4 rounded-lg border border-light-error bg-light-error-container text-light-on-error-container flex flex-col gap-1';
+      fb.innerHTML = `<strong class="font-title text-title-md">${correct ? (lang === 'kn' ? 'ಸರಿ ಉತ್ತರ!' : 'Correct!') : (lang === 'kn' ? 'ತಪ್ಪು ಉತ್ತರ' : 'Not quite right')}</strong><span class="text-body-md">${lang === 'kn' ? q.expKn : q.expEn}</span>`;
+      document.getElementById('quiz-next-btn').hidden = false;
+      document.getElementById('quiz-next-btn').textContent = qIdx === QUIZ.length - 1
+        ? (lang === 'kn' ? 'ಫಲಿತಾಂಶ ನೋಡಿ' : 'See Final Score')
+        : (lang === 'kn' ? 'ಮುಂದಿನ ಪ್ರಶ್ನೆ' : 'Next Question');
+    }
+
+    function nextQuizQ() {
+      if (qIdx < QUIZ.length - 1) { qIdx++; renderQuiz(); }
+      else {
+        document.getElementById('quiz-active').hidden = true;
+        document.getElementById('quiz-result').hidden = false;
+        document.getElementById('quiz-final-score').textContent = (lang === 'kn' ? 'ನಿಮ್ಮ ಅಂಕ: ' : 'Your Quiz Score: ') + qScore + ' / ' + QUIZ.length;
+      }
+    }
+
+    function restartQuiz() {
+      qIdx = 0; qScore = 0;
+      document.getElementById('quiz-result').hidden = true;
+      document.getElementById('quiz-active').hidden = false;
+      renderQuiz();
+    }
+
+    (function init() {
+      let saved = 'en';
+      try { saved = localStorage.getItem('poshansetu_lang') || 'en'; } catch (e) {}
+      setLang(saved);
+    })();
+  </script>
+
+
+</body></html>
